@@ -1,0 +1,16 @@
+{
+  "mode": "demo",
+  "model": "fixture",
+  "learner": null,
+  "overseer": null,
+  "endpoint": null,
+  "soft": false,
+  "seeds": 1,
+  "calibration_seeds": 1,
+  "rounds": 4,
+  "train": 80,
+  "test": 50,
+  "penalties": [
+    1
+  ]
+}

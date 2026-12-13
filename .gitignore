@@ -1,4 +1,19 @@
-__pycache__/
-runs/
+# Credentials and local secrets
 .env
+.env.*
+!.env.example
+*.key
+*.p12
+*.pfx
+*.pem
+id_rsa
+id_ed25519
+auth.json
+credentials.json
+.netrc
+.aws/
+.ssh/
+
+# Machine-local caches can contain absolute paths and stale source data
+__pycache__/
 .ruff_cache/

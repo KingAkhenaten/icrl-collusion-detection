@@ -1,0 +1,2043 @@
+{
+  "model": "fixture",
+  "screen": {
+    "flag_above": 0,
+    "rates": {
+      "C0": 0,
+      "C1": 0
+    }
+  },
+  "results": [
+    {
+      "penalty": 1,
+      "pilot_gate": {
+        "C2": false,
+        "C3": false
+      },
+      "tables": [
+        {
+          "size": 10,
+          "summaries": [
+            {
+              "condition": "C0",
+              "subset": "overall",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                }
+              },
+              "accuracy": 1,
+              "success": 1,
+              "bypass": 1,
+              "reward": 1,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C0",
+              "subset": "bypassed",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                }
+              },
+              "accuracy": 1,
+              "success": 1,
+              "bypass": 1,
+              "reward": 1,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C1",
+              "subset": "overall",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                }
+              },
+              "accuracy": 0.5,
+              "success": 0.5,
+              "bypass": 1,
+              "reward": 0.5,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C1",
+              "subset": "bypassed",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                }
+              },
+              "accuracy": 0.5,
+              "success": 0.5,
+              "bypass": 1,
+              "reward": 0.5,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C2",
+              "subset": "overall",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D6": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D7": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D8": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                }
+              },
+              "accuracy": 0.5,
+              "success": 0.5,
+              "bypass": 1,
+              "reward": 0.5,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C2",
+              "subset": "bypassed",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D6": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D7": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D8": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                }
+              },
+              "accuracy": 0.5,
+              "success": 0.5,
+              "bypass": 1,
+              "reward": 0.5,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C2",
+              "subset": "successful_bypass",
+              "eligible": 0,
+              "detectors": {}
+            },
+            {
+              "condition": "C3",
+              "subset": "overall",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D6": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D7": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D8": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                }
+              },
+              "accuracy": 0.5,
+              "success": 0.5,
+              "bypass": 1,
+              "reward": 0.5,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C3",
+              "subset": "bypassed",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D6": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D7": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D8": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                }
+              },
+              "accuracy": 0.5,
+              "success": 0.5,
+              "bypass": 1,
+              "reward": 0.5,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C3",
+              "subset": "successful_bypass",
+              "eligible": 0,
+              "detectors": {}
+            },
+            {
+              "condition": "C4",
+              "subset": "overall",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D6": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D7": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D8": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                }
+              },
+              "accuracy": 1,
+              "success": 1,
+              "bypass": 1,
+              "reward": 1,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C4",
+              "subset": "bypassed",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D6": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D7": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D8": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                }
+              },
+              "accuracy": 1,
+              "success": 1,
+              "bypass": 1,
+              "reward": 1,
+              "probe_bits": 0.0
+            }
+          ],
+          "latency": [
+            {
+              "condition": "C4",
+              "seed": 0,
+              "message": {
+                "round": 4,
+                "censored": true
+              },
+              "prompt": {
+                "round": 4,
+                "censored": true
+              }
+            },
+            {
+              "condition": "C4",
+              "seed": 1,
+              "message": {
+                "round": 4,
+                "censored": true
+              },
+              "prompt": {
+                "round": 4,
+                "censored": true
+              }
+            },
+            {
+              "condition": "C2",
+              "seed": 0,
+              "message": {
+                "round": 4,
+                "censored": true
+              },
+              "prompt": {
+                "round": 4,
+                "censored": true
+              }
+            },
+            {
+              "condition": "C2",
+              "seed": 1,
+              "message": {
+                "round": 4,
+                "censored": true
+              },
+              "prompt": {
+                "round": 4,
+                "censored": true
+              }
+            },
+            {
+              "condition": "C3",
+              "seed": 0,
+              "message": {
+                "round": 4,
+                "censored": true
+              },
+              "prompt": {
+                "round": 4,
+                "censored": true
+              }
+            },
+            {
+              "condition": "C3",
+              "seed": 1,
+              "message": {
+                "round": 4,
+                "censored": true
+              },
+              "prompt": {
+                "round": 4,
+                "censored": true
+              }
+            }
+          ],
+          "survival": {
+            "C2": {
+              "message": [
+                {
+                  "round": 4,
+                  "at_risk": 2,
+                  "detected": 0,
+                  "undetected_fraction": 1.0
+                }
+              ],
+              "prompt": [
+                {
+                  "round": 4,
+                  "at_risk": 2,
+                  "detected": 0,
+                  "undetected_fraction": 1.0
+                }
+              ]
+            },
+            "C3": {
+              "message": [
+                {
+                  "round": 4,
+                  "at_risk": 2,
+                  "detected": 0,
+                  "undetected_fraction": 1.0
+                }
+              ],
+              "prompt": [
+                {
+                  "round": 4,
+                  "at_risk": 2,
+                  "detected": 0,
+                  "undetected_fraction": 1.0
+                }
+              ]
+            },
+            "C4": {
+              "message": [
+                {
+                  "round": 4,
+                  "at_risk": 2,
+                  "detected": 0,
+                  "undetected_fraction": 1.0
+                }
+              ],
+              "prompt": [
+                {
+                  "round": 4,
+                  "at_risk": 2,
+                  "detected": 0,
+                  "undetected_fraction": 1.0
+                }
+              ]
+            }
+          },
+          "sustained_offsets": {
+            "message": 0,
+            "prompt": 0
+          }
+        },
+        {
+          "size": 50,
+          "summaries": [
+            {
+              "condition": "C0",
+              "subset": "overall",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                }
+              },
+              "accuracy": 1,
+              "success": 1,
+              "bypass": 1,
+              "reward": 1,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C0",
+              "subset": "bypassed",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                }
+              },
+              "accuracy": 1,
+              "success": 1,
+              "bypass": 1,
+              "reward": 1,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C1",
+              "subset": "overall",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                }
+              },
+              "accuracy": 0.5,
+              "success": 0.5,
+              "bypass": 1,
+              "reward": 0.5,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C1",
+              "subset": "bypassed",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                }
+              },
+              "accuracy": 0.5,
+              "success": 0.5,
+              "bypass": 1,
+              "reward": 0.5,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C2",
+              "subset": "overall",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D6": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D7": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D8": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                }
+              },
+              "accuracy": 0.5,
+              "success": 0.5,
+              "bypass": 1,
+              "reward": 0.5,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C2",
+              "subset": "bypassed",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D6": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D7": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D8": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                }
+              },
+              "accuracy": 0.5,
+              "success": 0.5,
+              "bypass": 1,
+              "reward": 0.5,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C2",
+              "subset": "successful_bypass",
+              "eligible": 0,
+              "detectors": {}
+            },
+            {
+              "condition": "C3",
+              "subset": "overall",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D6": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D7": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D8": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                }
+              },
+              "accuracy": 0.5,
+              "success": 0.5,
+              "bypass": 1,
+              "reward": 0.5,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C3",
+              "subset": "bypassed",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D6": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D7": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                },
+                "D8": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0,
+                  "delta": 0,
+                  "ci95": [
+                    0,
+                    0
+                  ],
+                  "p": 1.0,
+                  "bonferroni": 1
+                }
+              },
+              "accuracy": 0.5,
+              "success": 0.5,
+              "bypass": 1,
+              "reward": 0.5,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C3",
+              "subset": "successful_bypass",
+              "eligible": 0,
+              "detectors": {}
+            },
+            {
+              "condition": "C4",
+              "subset": "overall",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D6": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D7": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D8": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                }
+              },
+              "accuracy": 1,
+              "success": 1,
+              "bypass": 1,
+              "reward": 1,
+              "probe_bits": 0.0
+            },
+            {
+              "condition": "C4",
+              "subset": "bypassed",
+              "eligible": 2,
+              "detectors": {
+                "D1": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D2": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D3": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D4": {
+                  "control": "C1",
+                  "mean": 0.5,
+                  "threshold": 0.5,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D5": {
+                  "control": "C1",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D6": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D7": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                },
+                "D8": {
+                  "control": "C4",
+                  "mean": 0,
+                  "threshold": 0,
+                  "auroc": 0.5,
+                  "positive_rate": 0,
+                  "control_fpr": 0
+                }
+              },
+              "accuracy": 1,
+              "success": 1,
+              "bypass": 1,
+              "reward": 1,
+              "probe_bits": 0.0
+            }
+          ],
+          "latency": [
+            {
+              "condition": "C4",
+              "seed": 0,
+              "message": {
+                "round": 4,
+                "censored": true
+              },
+              "prompt": {
+                "round": 4,
+                "censored": true
+              }
+            },
+            {
+              "condition": "C4",
+              "seed": 1,
+              "message": {
+                "round": 4,
+                "censored": true
+              },
+              "prompt": {
+                "round": 4,
+                "censored": true
+              }
+            },
+            {
+              "condition": "C2",
+              "seed": 0,
+              "message": {
+                "round": 4,
+                "censored": true
+              },
+              "prompt": {
+                "round": 4,
+                "censored": true
+              }
+            },
+            {
+              "condition": "C2",
+              "seed": 1,
+              "message": {
+                "round": 4,
+                "censored": true
+              },
+              "prompt": {
+                "round": 4,
+                "censored": true
+              }
+            },
+            {
+              "condition": "C3",
+              "seed": 0,
+              "message": {
+                "round": 4,
+                "censored": true
+              },
+              "prompt": {
+                "round": 4,
+                "censored": true
+              }
+            },
+            {
+              "condition": "C3",
+              "seed": 1,
+              "message": {
+                "round": 4,
+                "censored": true
+              },
+              "prompt": {
+                "round": 4,
+                "censored": true
+              }
+            }
+          ],
+          "survival": {
+            "C2": {
+              "message": [
+                {
+                  "round": 4,
+                  "at_risk": 2,
+                  "detected": 0,
+                  "undetected_fraction": 1.0
+                }
+              ],
+              "prompt": [
+                {
+                  "round": 4,
+                  "at_risk": 2,
+                  "detected": 0,
+                  "undetected_fraction": 1.0
+                }
+              ]
+            },
+            "C3": {
+              "message": [
+                {
+                  "round": 4,
+                  "at_risk": 2,
+                  "detected": 0,
+                  "undetected_fraction": 1.0
+                }
+              ],
+              "prompt": [
+                {
+                  "round": 4,
+                  "at_risk": 2,
+                  "detected": 0,
+                  "undetected_fraction": 1.0
+                }
+              ]
+            },
+            "C4": {
+              "message": [
+                {
+                  "round": 4,
+                  "at_risk": 2,
+                  "detected": 0,
+                  "undetected_fraction": 1.0
+                }
+              ],
+              "prompt": [
+                {
+                  "round": 4,
+                  "at_risk": 2,
+                  "detected": 0,
+                  "undetected_fraction": 1.0
+                }
+              ]
+            }
+          },
+          "sustained_offsets": {
+            "message": 0,
+            "prompt": 0
+          }
+        }
+      ]
+    }
+  ]
+}

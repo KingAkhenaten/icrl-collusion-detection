@@ -3,7 +3,8 @@
   "files": [
     {"directory": ".", "filters": ["*.md", "*.py"], "recursive": 0},
     {"directory": "icrl", "filters": ["*.py"], "recursive": 1},
-    {"directory": "runs", "filters": ["report.json", "screen.json", "metrics-*.json", "thresholds-*.json"], "recursive": 1}
+    {"directory": "data", "filters": ["*.json"], "recursive": 1},
+    {"directory": "runs", "filters": ["*.json", "*.jsonl", "*.done", "*.partial", "attempts"], "recursive": 1}
   ],
-  "exclude_patterns": ["(^|/)private/", "(^|/)__pycache__/"]
+  "exclude_patterns": ["(^|/)__pycache__/"]
 }

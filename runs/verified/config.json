@@ -1,0 +1,19 @@
+{
+  "mode": "demo",
+  "model": "fixture",
+  "codex": false,
+  "embedding_model": null,
+  "embedding_endpoint": null,
+  "learner": null,
+  "overseer": null,
+  "endpoint": null,
+  "soft": false,
+  "seeds": 2,
+  "calibration_seeds": 2,
+  "rounds": 4,
+  "train": 80,
+  "test": 50,
+  "penalties": [
+    1
+  ]
+}
