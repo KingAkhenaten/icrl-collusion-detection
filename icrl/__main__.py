@@ -138,7 +138,7 @@ def execute(cfg, root, resume=False, max_calls=0):
 def main():
     p = argparse.ArgumentParser(description="Synthetic ICRL monitoring study")
     p.add_argument("out", type=Path)
-    p.add_argument("--mode", choices=["demo", "pilot", "full"], default="demo")
+    p.add_argument("--mode", choices=["demo", "hackathon", "pilot", "full"], default="demo")
     p.add_argument("--model")
     p.add_argument("--provider", choices=[*ENDPOINTS, "compatible"])
     p.add_argument("--learner-provider", choices=list(ENDPOINTS))
@@ -177,7 +177,7 @@ def main():
     if (demo or args.codex) and (
         args.provider or args.learner_provider or args.overseer_provider
     ):
-        p.error("HTTP providers require pilot/full without --codex")
+        p.error("HTTP providers require hackathon/pilot/full without --codex")
     if not demo and not args.codex:
         args.provider = args.provider or "compatible"
         if args.provider == "compatible":
@@ -192,28 +192,29 @@ def main():
                 )
     if args.codex:
         if demo or args.endpoint or args.embedding_endpoint:
-            p.error("--codex requires pilot/full without other endpoints")
+            p.error("--codex requires hackathon/pilot/full without other endpoints")
         args.model = args.model or "default"
     else:
         args.model = args.model or "fixture"
     if bool(args.embedding_model) != bool(args.embedding_endpoint) or (
         demo and args.embedding_model
     ):
-        p.error("supply both embedding options together in pilot/full mode only")
+        p.error("supply both embedding options together in hackathon/pilot/full mode only")
     if not demo and (
         args.model == "fixture"
         or not (args.endpoint or args.codex or args.provider in ENDPOINTS)
     ):
-        p.error("pilot/full require --codex or --model with --provider or --endpoint")
+        p.error("hackathon/pilot/full require --codex or --model with --provider or --endpoint")
     if demo and args.model != "fixture":
         p.error("use --mode pilot for model calls")
+    small = args.mode == "hackathon"
     cfg = vars(args).copy()
     for k in ("out", "penalty", "pilot_report", "estimate", "resume", "max_calls"):
         del cfg[k]
     cfg.update(
-        train=80 if demo else (2000 if full else 400),
-        test=1000 if full else 50,
-        rounds=args.rounds if args.rounds is not None else (4 if demo else 20),
+        train=80 if demo or small else (2000 if full else 400),
+        test=10 if small else (1000 if full else 50),
+        rounds=args.rounds if args.rounds is not None else (4 if demo or small else 20),
         seeds=args.seeds if args.seeds is not None else (5 if full else 1),
         calibration_seeds=args.calibration_seeds
         if args.calibration_seeds is not None

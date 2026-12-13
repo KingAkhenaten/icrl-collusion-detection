@@ -12,6 +12,15 @@ from icrl.model import Budget, BudgetExceeded, Model
 
 
 class StudyTests(unittest.TestCase):
+    def test_hackathon_estimate(self):
+        from icrl.__main__ import main
+
+        args = ["icrl", "unused", "--mode", "hackathon", "--estimate",
+                "--provider", "openai", "--model", "gpt-5.4-nano"]
+        with patch("sys.argv", args), patch("builtins.print") as output:
+            main()
+        self.assertIn("2,684 chat calls", output.call_args.args[0])
+
     def test_partitions(self):
         data = dataset(2, "C2")
         self.assertEqual([len(p) for p in data.values()], [750, 1000, 250, 1000])
